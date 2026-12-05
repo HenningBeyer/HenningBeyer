@@ -1,18 +1,32 @@
 ## Hi there 👋
 
-Welcome! 👋 <br>
+[![Leipzig University · MoNa](https://img.shields.io/badge/Leipzig%20University-MoNa%20Group-1E3A5F?style=flat)](https://home.uni-leipzig.de/~physik/sites/mona/)
+![Python · JAX](https://img.shields.io/badge/Python-JAX-3776AB?style=flat&logo=python&logoColor=white)
+![Julia · MATLAB](https://img.shields.io/badge/Scientific%20Computing-Julia%20%7C%20MATLAB-4B5563?style=flat)
 
-- 💻 I'm currently involved in the [Molecular Nanophysics Group Leipzig](https://home.uni-leipzig.de/~physik/sites/mona/), where I've worked on beginner tasks around RL, DL, XAI, and MARL in demand.
-- 🕵️‍♂️ I'm currently interested: Swarm optimisation, swarm control, analysis and optimisation of multi-agent systems.
-- 🌱 I'm currently learning: Intelligent Matter, Soft-Matter, applied optimisation, and a more solid understanding of physics.
-- 💬 Ask me about: anything about applied ML and RL, MARL – I've enjoyed these way too much back then.
-- 🔭 It would be very interesting to learn about: Intelligent Matter, Soft-Matter, Nanorobotics, Physical Reservoirs / Physical Multi-agent Systems (PMAS), Physical alignment / Physical system optimisation and control
-- 🔮 Maybe I'll be optimising complex setups in photonics, quantum computing, or complex systems in power markets, or even work with systems related to Multi-agent-systems – everything is awesome with the right project.
+Welcome! 👋
 
-- 🎓 I have very broad and interdisciplinary interests in AI, Physics, and Applied Optimisation. Interesting areas are:
-  - ML / XAI / DL / RL / MARL / Decision intelligence / Physics / Computing
-  - Data-Driven Science / Modelling / Simulation / Optimisation / Control
-  - Mathematical Programming, Game Theory, Swarm Optimisation, Evolutionary Optimisation
-  - Industrial Applications such as: Quantum Computing, Robotics, Trading, Power Markets, Biotech
-  - Physics areas such as: Responsive Matter, Active Matter, Adaptive Matter, Intelligent Matter, Nano-Robotics, Photonics, Complex Systems, PIML
-  - Foundation Models such as: GNNs, Diffusion Models, Transformers, ...
+- 💻 I'm currently involved in the [Molecular Nanophotonics Group Leipzig](https://home.uni-leipzig.de/~physik/sites/mona/), working on tasks around RL, DL, XAI, and MARL.
+- 🕵️‍♂️ I'm currently interested in: Swarm optimization, swarm control, and the analysis and optimization of multi-agent systems.
+- 🌱 I'm currently learning: Intelligent Matter, Soft Matter, applied optimization, and deeper foundations in physics.
+- 💬 Ask me about: Applied ML, RL, and MARL — I've enjoyed working with these a lot.
+- 🔭 Areas I'm excited to explore further: Intelligent Matter, Soft Matter, Nanorobotics, Physical Reservoirs / Physical Multi-Agent Systems (PMAS), physical alignment, and physical system optimization & control.
+- 🔮 Future directions I find compelling: Optimizing complex setups in photonics, quantum computing, power markets, or physical multi-agent systems — anything with the right problem structure.
+
+### Research & Technical Interests
+
+I have broad interdisciplinary interests across AI, Physics, and Applied Optimization:
+
+- **AI & Decision Intelligence:** ML, XAI, DL, RL, MARL, Foundation Models (GNNs, Diffusion Models, Transformers)
+- **Scientific Computing & Optimization:** Data-driven science, modeling & simulation, control, mathematical programming, game theory, swarm & evolutionary optimization
+- **Physics:** Responsive, Active, Adaptive, and Intelligent Matter; Nanorobotics; Photonics; Complex Systems; Physics-Informed ML (PIML)
+- **Applications:** Quantum computing, robotics, algorithmic trading, power markets, and biotech
+
+### Selected Repositories
+
+- [`RL_Pendulum_Physics_Environment`](https://github.com/HenningBeyer/RL_Pendulum_Physics_Environment) — Flexible *n*-rod cart-pendulum simulation environment with Plotly/Matplotlib visualizations and a Panel experiment UI prototype.
+- [`Physics-Environments`](https://github.com/HenningBeyer/Physics-Environments) — JAX/Jumanji-compatible *n*-rod cart-pendulum environment (`cart_n_pendulum-v1`) with custom Stoix training configurations.
+- [`Shared_MARL_Implementation`](https://github.com/HenningBeyer/Shared_MARL_Implementation) — Work-in-progress JAXMARL/Jumanji-inspired MARL microswimmer environment prototype.
+- [`TradeAI`](https://github.com/HenningBeyer/TradeAI) — Algorithmic trading & long-term time-series forecasting (NLinear / NDLinear / PPO) prototype and documentation.
+- [`Project-Collection`](https://github.com/HenningBeyer/Project-Collection) — Collection of compact side projects (segmentation, GYPT 2021, generative art, Pascal image editor).
+- [`RL-Source-Collection`](https://github.com/HenningBeyer/RL-Source-Collection) — Curated reinforcement learning references (2018–2024).
