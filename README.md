@@ -1,5 +1,9 @@
 ## Hi there 👋
 
+[![Leipzig University · MoNa](https://img.shields.io/badge/Leipzig%20University-MoNa%20Group-1E3A5F?style=flat)](https://home.uni-leipzig.de/~physik/sites/mona/)
+![Python · JAX](https://img.shields.io/badge/Python-JAX-3776AB?style=flat&logo=python&logoColor=white)
+![Julia · MATLAB](https://img.shields.io/badge/Scientific%20Computing-Julia%20%7C%20MATLAB-4B5563?style=flat)
+
 Welcome! 👋
 
 - 💻 I'm currently involved in the [Molecular Nanophotonics Group Leipzig](https://home.uni-leipzig.de/~physik/sites/mona/), working on tasks around RL, DL, XAI, and MARL.
