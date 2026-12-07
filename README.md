@@ -19,7 +19,7 @@ I have broad interdisciplinary interests across AI, Physics, and Applied Optimiz
 
 - **AI & Decision Intelligence:** ML, XAI, DL, RL, MARL, Foundation Models (GNNs, Diffusion Models, Transformers), AI Scientists
 - **Scientific Computing & Optimization:** Data-driven science, modeling & simulation, control, mathematical programming, game theory, swarm & evolutionary optimization
-- **Physics:** Active and Intelligent Matter; Nanorobotics; Photonics; Complex Systems; Physics-Informed ML (PIML); Operator Learning, AI formPhysics
+- **Physics:** Active and Intelligent Matter; Nanorobotics; Photonics; Complex Systems; Physics-Informed ML (PIML); Operator Learning, AI4Physics
 - **Applications:** Simulations, Microfluidics, Biotechnology, System Optimisation, power markets, real-world sustainability, high-stakes decision-making
 
 ### Selected Repositories
