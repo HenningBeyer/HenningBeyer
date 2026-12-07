@@ -30,3 +30,5 @@ I have broad interdisciplinary interests across AI, Physics, and Applied Optimiz
 - [`TradeAI`](https://github.com/HenningBeyer/TradeAI) — Algorithmic trading & long-term time-series forecasting (NLinear / NDLinear / PPO) prototype and documentation.
 - [`Project-Collection`](https://github.com/HenningBeyer/Project-Collection) — Collection of compact side projects (segmentation, GYPT 2021, generative art, Pascal image editor).
 - [`RL-Source-Collection`](https://github.com/HenningBeyer/RL-Source-Collection) — Curated reinforcement learning references (2018–2024).
+
+I love Antigravity! I already build my full research and development harness for it!
