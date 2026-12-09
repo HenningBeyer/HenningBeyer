@@ -3,6 +3,7 @@
 [![Leipzig University · MoNa](https://img.shields.io/badge/Leipzig%20University-MoNa%20Group-1E3A5F?style=flat)](https://home.uni-leipzig.de/~physik/sites/mona/)
 ![Python · JAX](https://img.shields.io/badge/Python-JAX-3776AB?style=flat&logo=python&logoColor=white)
 ![Julia · MATLAB](https://img.shields.io/badge/Scientific%20Computing-Julia%20%7C%20MATLAB-4B5563?style=flat)
+[![Antigravity](./assets/antigravity-badge.svg)](https://antigravity.google/)
 
 Welcome! 👋
 
@@ -32,5 +33,3 @@ I have broad interdisciplinary interests across AI, Physics, and Applied Optimiz
 - [`RL-Source-Collection`](https://github.com/HenningBeyer/RL-Source-Collection) — Curated reinforcement learning references (2018–2024).
 
 I love Antigravity! I already build my full research and development harness for it!
-
-[![Built with Google Antigravity](./assets/antigravity-badge.svg)](https://antigravity.google/)
