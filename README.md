@@ -32,3 +32,5 @@ I have broad interdisciplinary interests across AI, Physics, and Applied Optimiz
 - [`RL-Source-Collection`](https://github.com/HenningBeyer/RL-Source-Collection) — Curated reinforcement learning references (2018–2024).
 
 I love Antigravity! I already build my full research and development harness for it!
+
+[![Built with Google Antigravity](./assets/antigravity-badge.svg)](https://antigravity.google/)
