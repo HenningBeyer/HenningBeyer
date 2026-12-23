@@ -32,4 +32,4 @@ I have broad interdisciplinary interests across AI, Physics, and Applied Optimiz
 - [`Project-Collection`](https://github.com/HenningBeyer/Project-Collection) — Collection of compact side projects (segmentation, GYPT 2021, generative art, Pascal image editor).
 - [`RL-Source-Collection`](https://github.com/HenningBeyer/RL-Source-Collection) — Curated reinforcement learning references (2018–2024).
 
-I like to use Antigravity! I already build my full harness for research and production – a +500.000 LOC engineering marvel purely written in agy!
+I like to use Antigravity! I already build my full harness for research and production – a +500.000 LOC engineering marvel purely written by agy!
